@@ -2,6 +2,11 @@
 <html lang="uk">
   <head>
     <!-- СЮДИ КОД GTM ДЛЯ HEAD -->
+    <script
+      async
+      src="https://www.googletagmanager.com/gtm.js?id=GTM-WLPJWX2P"
+    ></script>
+
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta
@@ -24,7 +29,8 @@
         --radius: 24px;
         --container: 1200px;
         --gutter: clamp(20px, 4vw, 56px);
-        --font: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        --font:
+          system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
       }
 
       *,
@@ -226,7 +232,9 @@
         border-radius: 10px;
         font-weight: 700;
         cursor: pointer;
-        transition: background-color 180ms ease, transform 180ms ease;
+        transition:
+          background-color 180ms ease,
+          transform 180ms ease;
       }
 
       .button--primary {
@@ -419,6 +427,14 @@
   </head>
   <body>
     <!-- СЮДИ КОД GTM ДЛЯ BODY -->
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag("js", new Date());
+    </script>
+
     <header class="header">
       <div class="container header__inner">
         <a class="logo" href="#home" aria-label="GoSpace — на початок сторінки">
@@ -439,20 +455,33 @@
         <div class="container hero__intro">
           <div>
             <p class="eyebrow">
-              <span class="status-dot" aria-hidden="true"></span> Концепція нового простору в Ризі
+              <span class="status-dot" aria-hidden="true"></span> Концепція
+              нового простору в Ризі
             </p>
             <h1 id="hero-title">GoSpace</h1>
           </div>
           <div>
             <p class="hero__description">
-              Простір у Ризі для фрилансерів, студентів, IT-спільноти та друзів, де під одним дахом працюють тиха зона GoWorking і соціальна зона GoRelaxing.
+              Простір у Ризі для фрилансерів, студентів, IT-спільноти та друзів,
+              де під одним дахом працюють тиха зона GoWorking і соціальна зона
+              GoRelaxing.
             </p>
-            <button class="button button--primary" id="lead-button" type="button">Залишити заявку</button>
+            <button
+              class="button button--primary"
+              id="lead-button"
+              type="button"
+            >
+              Залишити заявку
+            </button>
           </div>
         </div>
       </section>
 
-      <section class="section benefits" id="benefits" aria-labelledby="benefits-title">
+      <section
+        class="section benefits"
+        id="benefits"
+        aria-labelledby="benefits-title"
+      >
         <div class="container">
           <div class="section__heading">
             <p class="eyebrow">01 — Переваги</p>
@@ -462,37 +491,56 @@
             <article class="benefit">
               <span class="benefit__symbol" aria-hidden="true">◎</span>
               <h3>Тиша без компромісів</h3>
-              <p>Дві ізольовані зони: працюй або навчайся в GoWorking, поки інші відпочивають у GoRelaxing.</p>
+              <p>
+                Дві ізольовані зони: працюй або навчайся в GoWorking, поки інші
+                відпочивають у GoRelaxing.
+              </p>
             </article>
             <article class="benefit">
               <span class="benefit__symbol" aria-hidden="true">＋</span>
               <h3>Бронювання з користю</h3>
-              <p>Частину вартості столу в GoRelaxing можна витратити на їжу та безалкогольні напої.</p>
+              <p>
+                Частину вартості столу в GoRelaxing можна витратити на їжу та
+                безалкогольні напої.
+              </p>
             </article>
             <article class="benefit">
               <span class="benefit__symbol" aria-hidden="true">↗</span>
               <h3>Люди та нові ідеї</h3>
-              <p>Зустрічай колег, навчайся разом, знайомся з IT-спільнотою та відпочивай у колі друзів.</p>
+              <p>
+                Зустрічай колег, навчайся разом, знайомся з IT-спільнотою та
+                відпочивай у колі друзів.
+              </p>
             </article>
           </div>
         </div>
       </section>
 
-      <section class="section pricing" id="pricing" aria-labelledby="pricing-title">
+      <section
+        class="section pricing"
+        id="pricing"
+        aria-labelledby="pricing-title"
+      >
         <div class="container">
           <div class="section__heading section__heading--wide">
             <div>
               <p class="eyebrow">02 — Тарифи</p>
               <h2 id="pricing-title">Обирай свій формат.</h2>
             </div>
-            <p>Прозорі планові ціни. У GoRelaxing ти бронюєш стіл, а не місце за столом.</p>
+            <p>
+              Прозорі планові ціни. У GoRelaxing ти бронюєш стіл, а не місце за
+              столом.
+            </p>
           </div>
           <div class="pricing__grid">
             <article class="price-card">
               <p class="price-card__label">GoWorking / індивідуально</p>
               <h3>Робоче місце</h3>
               <p class="price-card__amount">4 €<small> / год</small></p>
-              <p>Тиха зона, Wi-Fi, індивідуальне робоче місце з перегородкою. Без алкоголю.</p>
+              <p>
+                Тиха зона, Wi-Fi, індивідуальне робоче місце з перегородкою. Без
+                алкоголю.
+              </p>
             </article>
             <article class="price-card price-card--featured">
               <p class="price-card__label">GoRelaxing / вдень</p>
@@ -509,7 +557,10 @@
               <p>До 4 гостей. Два столи для 8 гостей — 80 € за 2 години.</p>
             </article>
           </div>
-          <p class="pricing__note">Додаткова година понад 2 години — 20 € без кредиту на меню. Алкоголь продається лише у GoRelaxing, оплачується окремо. Тарифи попередні.</p>
+          <p class="pricing__note">
+            Додаткова година понад 2 години — 20 € без кредиту на меню. Алкоголь
+            продається лише у GoRelaxing, оплачується окремо. Тарифи попередні.
+          </p>
         </div>
       </section>
     </main>
@@ -517,7 +568,11 @@
     <footer class="footer" id="contacts">
       <div class="container footer__inner">
         <div>
-          <a class="logo" href="#home" aria-label="GoSpace — на початок сторінки">
+          <a
+            class="logo"
+            href="#home"
+            aria-label="GoSpace — на початок сторінки"
+          >
             <span class="logo__mark" aria-hidden="true"></span>
             <span>Go<span class="logo__accent">Space</span></span>
           </a>
